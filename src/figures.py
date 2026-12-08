@@ -26,7 +26,7 @@ for ax, d in zip(axes.ravel(), TITLE):
     ax.set_xlabel("Relative MAE vs seasonal naive (geometric mean; lower is better)", color=MUTED)
 fig.legend(handles=[Patch(color=BLUE, label="Foundation models (zero-shot)"), Patch(color=ORANGE, label="Classical / naive baselines")],
            loc="upper center", ncol=2, frameon=False, bbox_to_anchor=(0.5, 1.0))
-plt.tight_layout(rect=(0, 0, 1, 0.965)); plt.savefig(FIGURES / "fig1_relative_mae.png", dpi=150); plt.close()
+plt.tight_layout(rect=(0, 0, 1, 0.965)); plt.savefig(FIGURES / "fig1_relative_mae_all_models.png", dpi=150); plt.close()
 
 c = pd.read_csv(TABLES / "covariate_tests_holm.csv")
 c = c[c.model.str.startswith("chronos-3-small")].sort_values("pct_change", ascending=False)
