@@ -1,0 +1,45 @@
+dataset,model,avg_rank,friedman_chi2,friedman_p
+pakistan_ecom,moirai-2.0-small,2.7308,111.0559,0.0
+pakistan_ecom,timesfm-2.5,2.9615,111.0559,0.0
+pakistan_ecom,chronos-3-small,4.2692,111.0559,0.0
+pakistan_ecom,chronos-3-mini,4.6154,111.0559,0.0
+pakistan_ecom,chronos-2,5.1154,111.0559,0.0
+pakistan_ecom,Window average,6.9231,111.0559,0.0
+pakistan_ecom,AutoETS,7.0769,111.0559,0.0
+pakistan_ecom,Naive,7.1154,111.0559,0.0
+pakistan_ecom,AutoTheta,7.6923,111.0559,0.0
+pakistan_ecom,AutoARIMA,8.5,111.0559,0.0
+pakistan_ecom,Seasonal naive,9.0,111.0559,0.0
+hm_index,chronos-2,2.6923,138.7972,0.0
+hm_index,chronos-3-mini,3.6154,138.7972,0.0
+hm_index,chronos-3-small,3.7692,138.7972,0.0
+hm_index,moirai-2.0-small,3.9231,138.7972,0.0
+hm_index,timesfm-2.5,4.2692,138.7972,0.0
+hm_index,Window average,6.8846,138.7972,0.0
+hm_index,AutoTheta,6.8846,138.7972,0.0
+hm_index,AutoARIMA,7.6923,138.7972,0.0
+hm_index,Naive,7.7692,138.7972,0.0
+hm_index,Seasonal naive,8.5,138.7972,0.0
+hm_index,AutoETS,10.0,138.7972,0.0
+hm_product,moirai-2.0-small,3.3462,144.4126,0.0
+hm_product,chronos-2,3.3846,144.4126,0.0
+hm_product,chronos-3-mini,3.5,144.4126,0.0
+hm_product,chronos-3-small,3.5769,144.4126,0.0
+hm_product,timesfm-2.5,4.0385,144.4126,0.0
+hm_product,AutoTheta,6.6538,144.4126,0.0
+hm_product,Naive,7.5385,144.4126,0.0
+hm_product,Window average,7.6538,144.4126,0.0
+hm_product,AutoARIMA,7.8462,144.4126,0.0
+hm_product,Seasonal naive,8.3846,144.4126,0.0
+hm_product,AutoETS,10.0769,144.4126,0.0
+pbs_monthly,chronos-3-small,4.52,58.1673,0.0
+pbs_monthly,chronos-3-mini,4.52,58.1673,0.0
+pbs_monthly,timesfm-2.5,4.64,58.1673,0.0
+pbs_monthly,Window average,4.72,58.1673,0.0
+pbs_monthly,Seasonal naive,4.76,58.1673,0.0
+pbs_monthly,AutoARIMA,5.56,58.1673,0.0
+pbs_monthly,moirai-2.0-small,6.28,58.1673,0.0
+pbs_monthly,AutoETS,6.6,58.1673,0.0
+pbs_monthly,AutoTheta,7.4,58.1673,0.0
+pbs_monthly,chronos-2,7.76,58.1673,0.0
+pbs_monthly,Naive,9.24,58.1673,0.0
