@@ -1,0 +1,465 @@
+id,timestamp,target
+Bed wear,2022-01-01,264.376
+Bed wear,2022-02-01,263.892
+Bed wear,2022-03-01,260.937
+Bed wear,2022-04-01,278.606
+Bed wear,2022-05-01,281.373
+Bed wear,2022-06-01,284.044
+Bed wear,2022-07-01,253.988
+Bed wear,2022-08-01,258.3
+Bed wear,2022-09-01,267.415
+Bed wear,2022-10-01,217.137
+Bed wear,2022-11-01,222.466
+Bed wear,2022-12-01,208.422
+Bed wear,2023-01-01,211.374
+Bed wear,2023-02-01,195.8
+Bed wear,2023-03-01,196.837
+Bed wear,2023-04-01,218.037
+Bed wear,2023-05-01,201.485
+Bed wear,2023-06-01,240.386
+Bed wear,2023-07-01,216.91
+Bed wear,2023-08-01,252.14
+Bed wear,2023-09-01,232.521
+Bed wear,2023-10-01,243.611
+Bed wear,2023-11-01,205.595
+Bed wear,2023-12-01,226.332
+Bed wear,2024-01-01,252.076
+Bed wear,2024-02-01,243.823
+Bed wear,2024-03-01,215.259
+Bed wear,2024-04-01,202.529
+Bed wear,2024-05-01,277.39
+Bed wear,2024-06-01,234.485
+Bed wear,2024-07-01,214.305
+Bed wear,2024-08-01,290.448
+Bed wear,2024-09-01,290.219
+Bed wear,2024-10-01,274.718
+Bed wear,2024-11-01,254.321
+Bed wear,2024-12-01,256.192
+Bed wear,2025-01-01,288.691
+Bed wear,2025-02-01,249.609
+Bed wear,2025-03-01,255.757
+Bed wear,2025-04-01,195.65
+Bed wear,2025-05-01,269.599
+Bed wear,2025-06-01,273.341
+Bed wear,2025-07-01,296.35415456579375
+Bed wear,2025-08-01,269.137
+Bed wear,2025-09-01,287.545
+Bed wear,2025-10-01,291.02
+Bed wear,2025-11-01,245.6
+Bed wear,2025-12-01,221.438
+Bed wear,2026-01-01,308.545
+Bed wear,2026-02-01,220.885
+Bed wear,2026-03-01,239.869
+Bed wear,2026-04-01,237.281
+Bed wear,2026-05-01,285.363
+Bed wear,2026-06-01,209.676
+Bed wear,2026-07-01,308.498
+Bed wear,2026-08-01,255.1357411008
+Bed wear,2026-09-01,289.1849222454
+Bed wear,2026-10-01,283.06220305309984
+Cotton cloth,2022-01-01,216.887
+Cotton cloth,2022-02-01,233.855
+Cotton cloth,2022-03-01,210.07
+Cotton cloth,2022-04-01,210.12
+Cotton cloth,2022-05-01,231.277
+Cotton cloth,2022-06-01,201.02
+Cotton cloth,2022-07-01,181.985
+Cotton cloth,2022-08-01,195.39
+Cotton cloth,2022-09-01,203.149
+Cotton cloth,2022-10-01,169.591
+Cotton cloth,2022-11-01,153.57
+Cotton cloth,2022-12-01,162.675
+Cotton cloth,2023-01-01,158.988
+Cotton cloth,2023-02-01,154.727
+Cotton cloth,2023-03-01,157.956
+Cotton cloth,2023-04-01,146.692
+Cotton cloth,2023-05-01,174.666
+Cotton cloth,2023-06-01,162.61
+Cotton cloth,2023-07-01,140.936
+Cotton cloth,2023-08-01,159.977
+Cotton cloth,2023-09-01,174.274
+Cotton cloth,2023-10-01,170.348
+Cotton cloth,2023-11-01,137.552
+Cotton cloth,2023-12-01,143.59
+Cotton cloth,2024-01-01,159.719
+Cotton cloth,2024-02-01,173.5
+Cotton cloth,2024-03-01,162.989
+Cotton cloth,2024-04-01,135.023
+Cotton cloth,2024-05-01,172.926
+Cotton cloth,2024-06-01,135.13
+Cotton cloth,2024-07-01,140.148
+Cotton cloth,2024-08-01,182.523
+Cotton cloth,2024-09-01,200.992
+Cotton cloth,2024-10-01,155.764
+Cotton cloth,2024-11-01,136.422
+Cotton cloth,2024-12-01,148.812
+Cotton cloth,2025-01-01,165.067
+Cotton cloth,2025-02-01,148.757
+Cotton cloth,2025-03-01,146.019
+Cotton cloth,2025-04-01,126.371
+Cotton cloth,2025-05-01,135.435
+Cotton cloth,2025-06-01,122.688
+Cotton cloth,2025-07-01,141.8225448895748
+Cotton cloth,2025-08-01,157.451
+Cotton cloth,2025-09-01,150.095
+Cotton cloth,2025-10-01,143.522
+Cotton cloth,2025-11-01,123.159
+Cotton cloth,2025-12-01,111.125
+Cotton cloth,2026-01-01,165.097
+Cotton cloth,2026-02-01,132.526
+Cotton cloth,2026-03-01,143.946
+Cotton cloth,2026-04-01,145.837
+Cotton cloth,2026-05-01,145.859
+Cotton cloth,2026-06-01,112.136
+Cotton cloth,2026-07-01,141.59
+Cotton cloth,2026-08-01,134.665
+Cotton cloth,2026-09-01,149.039
+Cotton cloth,2026-10-01,141.19775516179993
+Cotton yarn,2022-01-01,77.43
+Cotton yarn,2022-02-01,128.245
+Cotton yarn,2022-03-01,92.385
+Cotton yarn,2022-04-01,97.655
+Cotton yarn,2022-05-01,106.571
+Cotton yarn,2022-06-01,94.076
+Cotton yarn,2022-07-01,71.365
+Cotton yarn,2022-08-01,89.089
+Cotton yarn,2022-09-01,75.809
+Cotton yarn,2022-10-01,49.052
+Cotton yarn,2022-11-01,42.882
+Cotton yarn,2022-12-01,53.349
+Cotton yarn,2023-01-01,67.873
+Cotton yarn,2023-02-01,55.597
+Cotton yarn,2023-03-01,68.069
+Cotton yarn,2023-04-01,63.747
+Cotton yarn,2023-05-01,100.355
+Cotton yarn,2023-06-01,107.097
+Cotton yarn,2023-07-01,97.031
+Cotton yarn,2023-08-01,104.806
+Cotton yarn,2023-09-01,113.567
+Cotton yarn,2023-10-01,92.16
+Cotton yarn,2023-11-01,85.713
+Cotton yarn,2023-12-01,95.252
+Cotton yarn,2024-01-01,81.295
+Cotton yarn,2024-02-01,78.482
+Cotton yarn,2024-03-01,43.501
+Cotton yarn,2024-04-01,54.115
+Cotton yarn,2024-05-01,64.27
+Cotton yarn,2024-06-01,45.317
+Cotton yarn,2024-07-01,55.75
+Cotton yarn,2024-08-01,54.838
+Cotton yarn,2024-09-01,51.991
+Cotton yarn,2024-10-01,59.18
+Cotton yarn,2024-11-01,80.607
+Cotton yarn,2024-12-01,62.766
+Cotton yarn,2025-01-01,65.099
+Cotton yarn,2025-02-01,51.424
+Cotton yarn,2025-03-01,56.727
+Cotton yarn,2025-04-01,37.635
+Cotton yarn,2025-05-01,42.518
+Cotton yarn,2025-06-01,62.165
+Cotton yarn,2025-07-01,56.07025290087515
+Cotton yarn,2025-08-01,63.143
+Cotton yarn,2025-09-01,63.252
+Cotton yarn,2025-10-01,56.476
+Cotton yarn,2025-11-01,59.978
+Cotton yarn,2025-12-01,54.491
+Cotton yarn,2026-01-01,73.483
+Cotton yarn,2026-02-01,73.841
+Cotton yarn,2026-03-01,61.446
+Cotton yarn,2026-04-01,78.882
+Cotton yarn,2026-05-01,60.054
+Cotton yarn,2026-06-01,64.028
+Cotton yarn,2026-07-01,66.529
+Cotton yarn,2026-08-01,94.15
+Cotton yarn,2026-09-01,66.422
+Cotton yarn,2026-10-01,83.90956933760008
+Knitwear,2022-01-01,387.575
+Knitwear,2022-02-01,416.736
+Knitwear,2022-03-01,425.066
+Knitwear,2022-04-01,488.07
+Knitwear,2022-05-01,428.345
+Knitwear,2022-06-01,474.942
+Knitwear,2022-07-01,434.642
+Knitwear,2022-08-01,449.832
+Knitwear,2022-09-01,436.421
+Knitwear,2022-10-01,391.7
+Knitwear,2022-11-01,400.222
+Knitwear,2022-12-01,353.671
+Knitwear,2023-01-01,336.809
+Knitwear,2023-02-01,277.105
+Knitwear,2023-03-01,311.45
+Knitwear,2023-04-01,321.763
+Knitwear,2023-05-01,332.659
+Knitwear,2023-06-01,392.025
+Knitwear,2023-07-01,364.541
+Knitwear,2023-08-01,401.257
+Knitwear,2023-09-01,346.022
+Knitwear,2023-10-01,371.044
+Knitwear,2023-11-01,352.918
+Knitwear,2023-12-01,366.747
+Knitwear,2024-01-01,365.05
+Knitwear,2024-02-01,335.963
+Knitwear,2024-03-01,336.733
+Knitwear,2024-04-01,326.352
+Knitwear,2024-05-01,413.376
+Knitwear,2024-06-01,427.573
+Knitwear,2024-07-01,357.686
+Knitwear,2024-08-01,462.903
+Knitwear,2024-09-01,448.323
+Knitwear,2024-10-01,491.082
+Knitwear,2024-11-01,413.943
+Knitwear,2024-12-01,391.704
+Knitwear,2025-01-01,468.301
+Knitwear,2025-02-01,365.489
+Knitwear,2025-03-01,385.905
+Knitwear,2025-04-01,332.895
+Knitwear,2025-05-01,437.118
+Knitwear,2025-06-01,455.122
+Knitwear,2025-07-01,513.2767948833359
+Knitwear,2025-08-01,445.643
+Knitwear,2025-09-01,465.151
+Knitwear,2025-10-01,481.14
+Knitwear,2025-11-01,393.777
+Knitwear,2025-12-01,371.961
+Knitwear,2026-01-01,428.263
+Knitwear,2026-02-01,312.46
+Knitwear,2026-03-01,330.835
+Knitwear,2026-04-01,413.872
+Knitwear,2026-05-01,445.953
+Knitwear,2026-06-01,364.152
+Knitwear,2026-07-01,533.836
+Knitwear,2026-08-01,472.684960734
+Knitwear,2026-09-01,485.3769876844
+Knitwear,2026-10-01,488.6565629104001
+Readymade garments,2022-01-01,330.788
+Readymade garments,2022-02-01,356.116
+Readymade garments,2022-03-01,344.824
+Readymade garments,2022-04-01,350.721
+Readymade garments,2022-05-01,321.665
+Readymade garments,2022-06-01,368.701
+Readymade garments,2022-07-01,304.571
+Readymade garments,2022-08-01,330.021
+Readymade garments,2022-09-01,276.923
+Readymade garments,2022-10-01,275.545
+Readymade garments,2022-11-01,326.659
+Readymade garments,2022-12-01,319.134
+Readymade garments,2023-01-01,292.845
+Readymade garments,2023-02-01,255.157
+Readymade garments,2023-03-01,276.428
+Readymade garments,2023-04-01,247.428
+Readymade garments,2023-05-01,267.692
+Readymade garments,2023-06-01,319.563
+Readymade garments,2023-07-01,274.733
+Readymade garments,2023-08-01,284.019
+Readymade garments,2023-09-01,250.568
+Readymade garments,2023-10-01,274.363
+Readymade garments,2023-11-01,287.053
+Readymade garments,2023-12-01,298.52
+Readymade garments,2024-01-01,333.411
+Readymade garments,2024-02-01,306.999
+Readymade garments,2024-03-01,287.228
+Readymade garments,2024-04-01,291.288
+Readymade garments,2024-05-01,350.641
+Readymade garments,2024-06-01,324.781
+Readymade garments,2024-07-01,295.522
+Readymade garments,2024-08-01,363.006
+Readymade garments,2024-09-01,338.326
+Readymade garments,2024-10-01,361.943
+Readymade garments,2024-11-01,328.553
+Readymade garments,2024-12-01,357.042
+Readymade garments,2025-01-01,396.837
+Readymade garments,2025-02-01,329.131
+Readymade garments,2025-03-01,321.214
+Readymade garments,2025-04-01,302.687
+Readymade garments,2025-05-01,374.273
+Readymade garments,2025-06-01,360.123
+Readymade garments,2025-07-01,400.2515364821822
+Readymade garments,2025-08-01,328.096
+Readymade garments,2025-09-01,329.193
+Readymade garments,2025-10-01,370.821
+Readymade garments,2025-11-01,358.818
+Readymade garments,2025-12-01,357.374
+Readymade garments,2026-01-01,435.1
+Readymade garments,2026-02-01,327.285
+Readymade garments,2026-03-01,301.371
+Readymade garments,2026-04-01,350.773
+Readymade garments,2026-05-01,414.197
+Readymade garments,2026-06-01,315.344
+Readymade garments,2026-07-01,459.988
+Readymade garments,2026-08-01,368.6614499732
+Readymade garments,2026-09-01,401.4798901987
+Readymade garments,2026-10-01,396.6291820443004
+Textile group,2022-01-01,1551.89
+Textile group,2022-02-01,1684.313
+Textile group,2022-03-01,1625.242
+Textile group,2022-04-01,1739.122
+Textile group,2022-05-01,1641.961
+Textile group,2022-06-01,1706.245
+Textile group,2022-07-01,1481.173
+Textile group,2022-08-01,1575.816
+Textile group,2022-09-01,1527.03
+Textile group,2022-10-01,1356.972
+Textile group,2022-11-01,1420.921
+Textile group,2022-12-01,1356.061
+Textile group,2023-01-01,1321.768
+Textile group,2023-02-01,1180.45
+Textile group,2023-03-01,1257.804
+Textile group,2023-04-01,1232.834
+Textile group,2023-05-01,1320.558
+Textile group,2023-06-01,1471.976
+Textile group,2023-07-01,1311.659
+Textile group,2023-08-01,1455.226
+Textile group,2023-09-01,1360.905
+Textile group,2023-10-01,1437.289
+Textile group,2023-11-01,1318.536
+Textile group,2023-12-01,1399.655
+Textile group,2024-01-01,1455.3
+Textile group,2024-02-01,1407.105
+Textile group,2024-03-01,1300.288
+Textile group,2024-04-01,1237.313
+Textile group,2024-05-01,1558.235
+Textile group,2024-06-01,1414.417
+Textile group,2024-07-01,1271.136
+Textile group,2024-08-01,1644.333
+Textile group,2024-09-01,1604.856
+Textile group,2024-10-01,1625.875
+Textile group,2024-11-01,1461.07
+Textile group,2024-12-01,1477.3
+Textile group,2025-01-01,1685.905
+Textile group,2025-02-01,1413.265
+Textile group,2025-03-01,1430.003
+Textile group,2025-04-01,1220.655
+Textile group,2025-05-01,1530.927
+Textile group,2025-06-01,1521.715
+Textile group,2025-07-01,1679.5909858131593
+Textile group,2025-08-01,1523.635
+Textile group,2025-09-01,1572.896
+Textile group,2025-10-01,1616.576
+Textile group,2025-11-01,1423.579
+Textile group,2025-12-01,1350.86
+Textile group,2026-01-01,1738.805
+Textile group,2026-02-01,1311.207
+Textile group,2026-03-01,1328.974
+Textile group,2026-04-01,1480.266
+Textile group,2026-05-01,1640.104
+Textile group,2026-06-01,1267.443
+Textile group,2026-07-01,1814.076
+Textile group,2026-08-01,1583.9047882496998
+Textile group,2026-09-01,1695.9710071678999
+Textile group,2026-10-01,1703.7718539141001
+Total exports,2022-01-01,2613.883
+Total exports,2022-02-01,2833.75
+Total exports,2022-03-01,2777.263
+Total exports,2022-04-01,2896.897
+Total exports,2022-05-01,2623.839
+Total exports,2022-06-01,2911.35
+Total exports,2022-07-01,2250.259
+Total exports,2022-08-01,2482.908
+Total exports,2022-09-01,2436.99
+Total exports,2022-10-01,2383.718
+Total exports,2022-11-01,2388.554
+Total exports,2022-12-01,2312.74
+Total exports,2023-01-01,2244.256
+Total exports,2023-02-01,2190.505
+Total exports,2023-03-01,2372.309
+Total exports,2023-04-01,2136.769
+Total exports,2023-05-01,2199.887
+Total exports,2023-06-01,2356.307
+Total exports,2023-07-01,2067.926
+Total exports,2023-08-01,2365.953
+Total exports,2023-09-01,2476.187
+Total exports,2023-10-01,2689.691
+Total exports,2023-11-01,2572.636
+Total exports,2023-12-01,2822.446
+Total exports,2024-01-01,2791.967
+Total exports,2024-02-01,2582.775
+Total exports,2024-03-01,2567.081
+Total exports,2024-04-01,2351.16
+Total exports,2024-05-01,2838.959
+Total exports,2024-06-01,2558.126
+Total exports,2024-07-01,2307.088
+Total exports,2024-08-01,2762.254
+Total exports,2024-09-01,2836.433
+Total exports,2024-10-01,2982.139
+Total exports,2024-11-01,2832.71
+Total exports,2024-12-01,2910.804
+Total exports,2025-01-01,2951.47
+Total exports,2025-02-01,2490.294
+Total exports,2025-03-01,2644.923
+Total exports,2025-04-01,2177.624
+Total exports,2025-05-01,2671.217
+Total exports,2025-06-01,2477.352
+Total exports,2025-07-01,2685.293
+Total exports,2025-08-01,2416.424
+Total exports,2025-09-01,2499.179
+Total exports,2025-10-01,2847.537
+Total exports,2025-11-01,2420.402
+Total exports,2025-12-01,2267.729
+Total exports,2026-01-01,3055.372
+Total exports,2026-02-01,2276.489
+Total exports,2026-03-01,2264.062
+Total exports,2026-04-01,2468.279
+Total exports,2026-05-01,2688.965
+Total exports,2026-06-01,2242.452
+Total exports,2026-07-01,2951.246
+Total exports,2026-08-01,2570.0508067446003
+Total exports,2026-09-01,2990.8020486305004
+Total exports,2026-10-01,2994.6651517366
+Towels,2022-01-01,91.068
+Towels,2022-02-01,101.333
+Towels,2022-03-01,102.901
+Towels,2022-04-01,108.27
+Towels,2022-05-01,92.252
+Towels,2022-06-01,91.225
+Towels,2022-07-01,74.965
+Towels,2022-08-01,75.036
+Towels,2022-09-01,87.279
+Towels,2022-10-01,79.58
+Towels,2022-11-01,92.649
+Towels,2022-12-01,82.186
+Towels,2023-01-01,91.137
+Towels,2023-02-01,83.664
+Towels,2023-03-01,78.791
+Towels,2023-04-01,79.592
+Towels,2023-05-01,87.483
+Towels,2023-06-01,87.231
+Towels,2023-07-01,72.766
+Towels,2023-08-01,87.018
+Towels,2023-09-01,84.35
+Towels,2023-10-01,93.853
+Towels,2023-11-01,74.557
+Towels,2023-12-01,87.589
+Towels,2024-01-01,96.07
+Towels,2024-02-01,94.542
+Towels,2024-03-01,93.054
+Towels,2024-04-01,80.748
+Towels,2024-05-01,103.389
+Towels,2024-06-01,87.173
+Towels,2024-07-01,70.093
+Towels,2024-08-01,100.673
+Towels,2024-09-01,90.55
+Towels,2024-10-01,95.14
+Towels,2024-11-01,85.285
+Towels,2024-12-01,88.262
+Towels,2025-01-01,101.967
+Towels,2025-02-01,97.365
+Towels,2025-03-01,89.398
+Towels,2025-04-01,84.598
+Towels,2025-05-01,92.093
+Towels,2025-06-01,87.188
+Towels,2025-07-01,93.87694593223542
+Towels,2025-08-01,85.24
+Towels,2025-09-01,86.004
+Towels,2025-10-01,90.371
+Towels,2025-11-01,79.9
+Towels,2025-12-01,77.884
+Towels,2026-01-01,116.335
+Towels,2026-02-01,81.422
+Towels,2026-03-01,90.522
+Towels,2026-04-01,88.938
+Towels,2026-05-01,104.901
+Towels,2026-06-01,66.332
+Towels,2026-07-01,106.364
+Towels,2026-08-01,84.771
+Towels,2026-09-01,100.43456
+Towels,2026-10-01,99.61621734379985
