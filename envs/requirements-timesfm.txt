@@ -1,0 +1,5 @@
+# Separate environment (Python 3.11+): TimesFM 2.5 (PyTorch)
+timesfm==3.0.2
+torch==2.15.0
+pandas==3.1.2
+numpy==2.5.5

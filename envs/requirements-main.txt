@@ -1,0 +1,14 @@
+# Python 3.11-3.13. Data prep, Chronos family, statsforecast baselines, evaluation, figures.
+chronos-forecasting==3.0.0
+statsforecast==2.1.1
+torch==2.15.0
+transformers==5.27.0
+pandas==2.3.3
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+openpyxl==3.1.5
+requests==2.34.2
+pdfplumber==0.11.10
+kagglehub==1.0.3
