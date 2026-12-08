@@ -70,7 +70,7 @@ Three environments are needed because the model libraries pin incompatible depen
 python3 -m venv .venv-main    && .venv-main/bin/pip install -r envs/requirements-main.txt
 python3 -m venv .venv-timesfm && .venv-timesfm/bin/pip install -r envs/requirements-timesfm.txt
 uv venv -p 3.11 .venv-moirai  && uv pip install -p .venv-moirai/bin/python -r envs/requirements-moirai.txt
-./run_all.sh
+bash run_all.sh
 ```
 
 To re-score after running the models: `cd src && python evaluate.py && python figures.py`.
