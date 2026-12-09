@@ -1,53 +1,53 @@
 dataset,model,avg_rank,friedman_chi2,friedman_p
-pakistan_ecom,moirai-2.0-small,3.5385,135.5757,0.0
-pakistan_ecom,timesfm-2.5,3.5769,135.5757,0.0
-pakistan_ecom,timesfm-3.0,4.0769,135.5757,0.0
-pakistan_ecom,chronos-3-large,5.0769,135.5757,0.0
-pakistan_ecom,chronos-3-small,5.6923,135.5757,0.0
-pakistan_ecom,chronos-3-mini,6.0385,135.5757,0.0
-pakistan_ecom,chronos-2,6.3846,135.5757,0.0
-pakistan_ecom,Window average,8.5769,135.5757,0.0
-pakistan_ecom,Naive,8.6923,135.5757,0.0
-pakistan_ecom,AutoETS,8.8077,135.5757,0.0
-pakistan_ecom,AutoTheta,9.4231,135.5757,0.0
-pakistan_ecom,AutoARIMA,10.1538,135.5757,0.0
-pakistan_ecom,Seasonal naive,10.9615,135.5757,0.0
-hm_index,chronos-2,3.3077,159.8597,0.0
-hm_index,timesfm-3.0,4.1923,159.8597,0.0
-hm_index,chronos-3-mini,4.5769,159.8597,0.0
-hm_index,chronos-3-large,4.8846,159.8597,0.0
-hm_index,chronos-3-small,5.0385,159.8597,0.0
-hm_index,moirai-2.0-small,5.2308,159.8597,0.0
-hm_index,timesfm-2.5,5.5,159.8597,0.0
-hm_index,Window average,8.5385,159.8597,0.0
-hm_index,AutoTheta,8.5385,159.8597,0.0
-hm_index,AutoARIMA,9.4615,159.8597,0.0
-hm_index,Naive,9.5385,159.8597,0.0
-hm_index,Seasonal naive,10.2692,159.8597,0.0
-hm_index,AutoETS,11.9231,159.8597,0.0
-hm_product,chronos-2,4.1538,163.907,0.0
-hm_product,moirai-2.0-small,4.4231,163.907,0.0
-hm_product,timesfm-3.0,4.4231,163.907,0.0
-hm_product,chronos-3-mini,4.5385,163.907,0.0
-hm_product,chronos-3-small,4.6538,163.907,0.0
-hm_product,chronos-3-large,4.8846,163.907,0.0
-hm_product,timesfm-2.5,5.1538,163.907,0.0
-hm_product,AutoTheta,8.2308,163.907,0.0
-hm_product,Naive,9.3077,163.907,0.0
-hm_product,Window average,9.3462,163.907,0.0
-hm_product,AutoARIMA,9.6923,163.907,0.0
-hm_product,Seasonal naive,10.1923,163.907,0.0
-hm_product,AutoETS,12.0,163.907,0.0
-pbs_monthly,chronos-3-large,4.68,72.3903,0.0
-pbs_monthly,chronos-3-small,5.52,72.3903,0.0
-pbs_monthly,Seasonal naive,5.52,72.3903,0.0
-pbs_monthly,chronos-3-mini,5.52,72.3903,0.0
-pbs_monthly,timesfm-2.5,5.6,72.3903,0.0
-pbs_monthly,Window average,5.8,72.3903,0.0
-pbs_monthly,timesfm-3.0,6.36,72.3903,0.0
-pbs_monthly,AutoARIMA,6.76,72.3903,0.0
-pbs_monthly,moirai-2.0-small,7.68,72.3903,0.0
-pbs_monthly,AutoETS,8.0,72.3903,0.0
-pbs_monthly,AutoTheta,9.04,72.3903,0.0
-pbs_monthly,chronos-2,9.48,72.3903,0.0
-pbs_monthly,Naive,11.04,72.3903,0.0
+pakistan_ecom,moirai-2.0-small,3.5385,139.43,7.8235e-24
+pakistan_ecom,timesfm-2.5,3.7692,139.43,7.8235e-24
+pakistan_ecom,timesfm-3.0,4.2692,139.43,7.8235e-24
+pakistan_ecom,chronos-3-small,4.6154,139.43,7.8235e-24
+pakistan_ecom,chronos-3-large,5.1923,139.43,7.8235e-24
+pakistan_ecom,chronos-3-mini,6,139.43,7.8235e-24
+pakistan_ecom,chronos-2,6.6923,139.43,7.8235e-24
+pakistan_ecom,Window average,8.6923,139.43,7.8235e-24
+pakistan_ecom,Naive,8.7692,139.43,7.8235e-24
+pakistan_ecom,AutoETS,8.8462,139.43,7.8235e-24
+pakistan_ecom,AutoTheta,9.4231,139.43,7.8235e-24
+pakistan_ecom,AutoARIMA,10.231,139.43,7.8235e-24
+pakistan_ecom,Seasonal naive,10.962,139.43,7.8235e-24
+hm_index,chronos-2,3.5769,170.12,4.5116e-30
+hm_index,chronos-3-large,3.6538,170.12,4.5116e-30
+hm_index,timesfm-3.0,4.3077,170.12,4.5116e-30
+hm_index,chronos-3-mini,4.5385,170.12,4.5116e-30
+hm_index,chronos-3-small,4.7308,170.12,4.5116e-30
+hm_index,moirai-2.0-small,5.4615,170.12,4.5116e-30
+hm_index,timesfm-2.5,5.9231,170.12,4.5116e-30
+hm_index,AutoTheta,8.6154,170.12,4.5116e-30
+hm_index,Window average,8.8077,170.12,4.5116e-30
+hm_index,AutoARIMA,9.5385,170.12,4.5116e-30
+hm_index,Naive,9.6154,170.12,4.5116e-30
+hm_index,Seasonal naive,10.308,170.12,4.5116e-30
+hm_index,AutoETS,11.923,170.12,4.5116e-30
+hm_product,chronos-3-large,3.9615,165.69,3.6244e-29
+hm_product,chronos-3-small,4.0385,165.69,3.6244e-29
+hm_product,chronos-2,4.1923,165.69,3.6244e-29
+hm_product,moirai-2.0-small,4.6538,165.69,3.6244e-29
+hm_product,timesfm-3.0,4.8846,165.69,3.6244e-29
+hm_product,chronos-3-mini,5.1154,165.69,3.6244e-29
+hm_product,timesfm-2.5,5.3846,165.69,3.6244e-29
+hm_product,AutoTheta,8.2308,165.69,3.6244e-29
+hm_product,Naive,9.1923,165.69,3.6244e-29
+hm_product,Window average,9.5,165.69,3.6244e-29
+hm_product,AutoARIMA,9.6923,165.69,3.6244e-29
+hm_product,Seasonal naive,10.192,165.69,3.6244e-29
+hm_product,AutoETS,11.962,165.69,3.6244e-29
+pbs_monthly,timesfm-2.5,4.76,59.884,2.37e-08
+pbs_monthly,Window average,5.32,59.884,2.37e-08
+pbs_monthly,Seasonal naive,5.4,59.884,2.37e-08
+pbs_monthly,timesfm-3.0,5.8,59.884,2.37e-08
+pbs_monthly,AutoARIMA,6.12,59.884,2.37e-08
+pbs_monthly,chronos-3-small,6.24,59.884,2.37e-08
+pbs_monthly,chronos-3-large,6.52,59.884,2.37e-08
+pbs_monthly,moirai-2.0-small,7.04,59.884,2.37e-08
+pbs_monthly,chronos-3-mini,7.44,59.884,2.37e-08
+pbs_monthly,AutoETS,7.76,59.884,2.37e-08
+pbs_monthly,AutoTheta,8.48,59.884,2.37e-08
+pbs_monthly,chronos-2,9.28,59.884,2.37e-08
+pbs_monthly,Naive,11.04,59.884,2.37e-08

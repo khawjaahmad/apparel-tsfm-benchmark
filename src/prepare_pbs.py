@@ -1,4 +1,4 @@
-"""Build monthly export series (US$ thousand) from Pakistan Bureau of Statistics monthly export statements.
+"""Build monthly export series (read in US$ thousand, saved in US$ million) from Pakistan Bureau of Statistics monthly export statements.
 
 Each PBS statement reports a month, the previous month (revised) and the same month a year earlier.
 We keep, for every month, the most final figure available: previous-month (revised) > current (provisional) > year-ago.
