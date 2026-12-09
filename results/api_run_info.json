@@ -1,0 +1,24 @@
+{
+  "health": {
+    "status": "ok",
+    "models": [
+      "chronos",
+      "timesfm"
+    ]
+  },
+  "run_at_utc": "2026-12-09T03:30:32Z",
+  "chronos": {
+    "model": "amazon/chronos-3-large",
+    "endpoint": "/chronos/predict_df",
+    "cross_learning": false
+  },
+  "timesfm": {
+    "model": "google/timesfm-3.0-pytorch",
+    "endpoint": "/forecast"
+  },
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ]
+}

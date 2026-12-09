@@ -7,3 +7,4 @@ __pycache__/
 .DS_Store
 results/forecasts/
 results/tables/scores_per_series_origin.csv
+results/sensitivity_cross_learning_on/

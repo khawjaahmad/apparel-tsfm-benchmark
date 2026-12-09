@@ -30,8 +30,18 @@ def splits(name: str, df: pd.DataFrame):
         yield i, cut, df[df.timestamp <= cut], df[(df.timestamp > cut) & (df.timestamp <= cut + offset(name, H))]
 
 
+def cross_learning() -> bool:
+    """Chronos cross-learning (joint forecasting of all series of a dataset). Off by default; set
+    CHRONOS_CROSS_LEARNING=1 to produce the side-check forecasts."""
+    import os
+    return os.environ.get("CHRONOS_CROSS_LEARNING") == "1"
+
+
 def save_forecasts(rows: list, name: str, tag: str):
-    from config import FORECASTS
+    """Write forecasts. With CHRONOS_CROSS_LEARNING=1 (side check) they go to results/sensitivity_cross_learning_on/."""
+    from config import FORECASTS, RESULTS
+    folder = RESULTS / "sensitivity_cross_learning_on" if cross_learning() else FORECASTS
+    folder.mkdir(parents=True, exist_ok=True)
     out = pd.concat(rows, ignore_index=True)
-    out.to_csv(FORECASTS / f"{name}__{tag}.csv.gz", index=False)
+    out.to_csv(folder / f"{name}__{tag}.csv.gz", index=False)
     return out

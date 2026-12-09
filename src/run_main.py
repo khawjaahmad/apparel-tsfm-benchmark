@@ -26,7 +26,9 @@ COVARIATE_RUNS = {  # only for datasets that carry event covariates
 
 
 def foundation(pipe, ctx, H, fut=None, cols=()):
-    kw = dict(prediction_length=H, quantile_levels=QUANTILES, id_column="id", timestamp_column="timestamp", target="target")
+    # cross_learning=False (default): every series is forecast on its own, as TimesFM and Moirai do (Chronos-3's own default is True)
+    kw = dict(prediction_length=H, quantile_levels=QUANTILES, id_column="id", timestamp_column="timestamp", target="target",
+              cross_learning=data.cross_learning())
     if fut is not None:
         kw["future_df"] = fut
     p = pipe.predict_df(ctx[["id", "timestamp", "target", *cols]], **kw)

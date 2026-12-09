@@ -1,8 +1,8 @@
 """Chronos-3-large and TimesFM-3.0 through a self-hosted forecasting API (see README).
 Needs TIMESERIES_API_URL and TIMESERIES_API_KEY in the environment; the key is never stored.
 Usage: python run_api.py [dataset ...]"""
-import os, sys, time, requests, pandas as pd
-from config import DATASETS, QUANTILES
+import os, sys, time, json, requests, pandas as pd
+from config import DATASETS, QUANTILES, RESULTS
 import data
 
 URL = os.environ["TIMESERIES_API_URL"].rstrip("/")
@@ -14,7 +14,12 @@ QK = {f"q{q}": str(q) for q in QUANTILES}
 
 def post(path, body, tries=4):
     for k in range(tries):
-        r = S.post(f"{URL}{path}", json=body, timeout=100)
+        try:
+            r = S.post(f"{URL}{path}", json=body, timeout=100)
+        except requests.RequestException as e:  # network error: wait and retry
+            if k == tries - 1:
+                raise
+            time.sleep(5 * (k + 1)); continue
         if r.ok:
             return r.json()
         if r.status_code in (422, 401):
@@ -30,7 +35,8 @@ def rows(df, cols):
 
 
 def chronos_large(ctx, test, H, cols=()):
-    body = {"context": rows(ctx, ["target", *cols]), "prediction_length": H, "quantile_levels": QUANTILES}
+    body = {"context": rows(ctx, ["target", *cols]), "prediction_length": H, "quantile_levels": QUANTILES,
+            "cross_learning": data.cross_learning()}  # off by default: each series on its own, as in run_main.py
     if cols:
         body["future"] = rows(test, list(cols))
     p = pd.DataFrame(post("/chronos/predict_df", body)["predictions"])
@@ -55,7 +61,11 @@ def timesfm3(ctx, test, H, freq, cut, name, cols=()):
 
 
 if __name__ == "__main__":
-    print(S.get(f"{URL}/health", timeout=30).json())
+    info = {"health": S.get(f"{URL}/health", timeout=30).json(), "run_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "chronos": {"model": "amazon/chronos-3-large", "endpoint": "/chronos/predict_df", "cross_learning": data.cross_learning()},
+            "timesfm": {"model": "google/timesfm-3.0-pytorch", "endpoint": "/forecast"}, "quantiles": QUANTILES}
+    print(info)
+    (RESULTS / ("api_run_info_cross_learning_on.json" if data.cross_learning() else "api_run_info.json")).write_text(json.dumps(info, indent=2))
     for name in sys.argv[1:] or list(DATASETS):
         c = DATASETS[name]; df = data.load(name); has_cov = "big_sale" in df.columns
         freq = "D" if c["freq"] == "D" else "MS"; out, t0 = [], time.time()

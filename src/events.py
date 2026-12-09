@@ -1,4 +1,4 @@
-"""Known-in-advance calendar events for Pakistan (verified dates, see README)."""
+"""Known-in-advance calendar events for Pakistan (Pakistan observance dates, checked against government holiday notifications)."""
 import pandas as pd
 
 # Pakistan observance dates (Central Ruet-e-Hilal Committee; checked against

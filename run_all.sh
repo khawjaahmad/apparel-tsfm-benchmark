@@ -9,7 +9,7 @@ MOI=${MOIRAI_PY:-../.venv-moirai/bin/python}
 
 $MAIN prepare_pakistan.py
 $MAIN prepare_hm.py
-$MAIN prepare_pbs.py || $MAIN prepare_pbs.py --snapshot   # falls back to the shipped snapshot if PBS changed its site
+$MAIN prepare_pbs.py --snapshot   # the shipped snapshot fixes the series; run prepare_pbs.py without --snapshot to re-scrape PBS
 
 $MAIN run_main.py
 $TFM run_timesfm.py

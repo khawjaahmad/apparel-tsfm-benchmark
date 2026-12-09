@@ -5,21 +5,21 @@ from matplotlib.patches import Patch
 from config import TABLES, FIGURES
 
 BLUE, ORANGE, INK, MUTED = "#257de0", "#f47230", "#191919", "#666666"  # palette validated for colour-vision deficiency
-TITLE = {"pakistan_ecom": "Pakistan e-commerce, daily", "hm_index": "H&M departments, daily",
+TITLE = {"pakistan_ecom": "Pakistan e-commerce, daily", "hm_index": "H&M index groups, daily",
          "hm_product": "H&M product groups, daily", "pbs_monthly": "Pakistan PBS exports, monthly"}
-ZERO = ["chronos-3-small", "chronos-3-mini", "chronos-2", "timesfm-2.5", "moirai-2.0-small", "chronos-3-large", "timesfm-3.0"]
+from evaluate import ZERO_SHOT as ZERO
 plt.rcParams.update({"font.size": 9, "axes.edgecolor": "#999", "xtick.color": MUTED, "ytick.color": INK})
 s = pd.read_csv(TABLES / "summary.csv")
 
 fig, axes = plt.subplots(2, 2, figsize=(12, 8.8))
 for ax, d in zip(axes.ravel(), TITLE):
-    x = s[(s.dataset == d) & (~s.model.str.contains(r"\+") | (s.model == "chronos-3-small+events"))]
+    x = s[(s.dataset == d) & ~s.model.str.contains(r"\+")]  # zero-shot and classical only; covariates are in figure 2
     x = x.sort_values("rel_MAE_vs_snaive", ascending=False); y = np.arange(len(x))
-    ax.barh(y, x.rel_MAE_vs_snaive, color=[BLUE if (m in ZERO or "+" in m) else ORANGE for m in x.model],
+    ax.barh(y, x.rel_MAE_vs_snaive, color=[BLUE if m in ZERO else ORANGE for m in x.model],
             height=0.62, edgecolor="white", linewidth=2)
     for yi, v in zip(y, x.rel_MAE_vs_snaive):
         ax.text(v + 0.01, yi, f"{v:.2f}", va="center", fontsize=8, color=INK)
-    ax.set_yticks(y); ax.set_yticklabels([m.replace("+events", " + event covariates") for m in x.model])
+    ax.set_yticks(y); ax.set_yticklabels(list(x.model))
     ax.axvline(1, color=MUTED, lw=1, ls=":"); ax.set_xlim(0, max(1.35, x.rel_MAE_vs_snaive.max() + 0.12))
     ax.set_title(TITLE[d], fontsize=10, loc="left", color=INK); ax.grid(axis="x", color="#eee"); ax.set_axisbelow(True)
     for sp in ("top", "right"): ax.spines[sp].set_visible(False)
