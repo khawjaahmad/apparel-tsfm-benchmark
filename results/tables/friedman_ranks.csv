@@ -1,45 +1,53 @@
 dataset,model,avg_rank,friedman_chi2,friedman_p
-pakistan_ecom,moirai-2.0-small,2.7308,111.0559,0.0
-pakistan_ecom,timesfm-2.5,2.9615,111.0559,0.0
-pakistan_ecom,chronos-3-small,4.2692,111.0559,0.0
-pakistan_ecom,chronos-3-mini,4.6154,111.0559,0.0
-pakistan_ecom,chronos-2,5.1154,111.0559,0.0
-pakistan_ecom,Window average,6.9231,111.0559,0.0
-pakistan_ecom,AutoETS,7.0769,111.0559,0.0
-pakistan_ecom,Naive,7.1154,111.0559,0.0
-pakistan_ecom,AutoTheta,7.6923,111.0559,0.0
-pakistan_ecom,AutoARIMA,8.5,111.0559,0.0
-pakistan_ecom,Seasonal naive,9.0,111.0559,0.0
-hm_index,chronos-2,2.6923,138.7972,0.0
-hm_index,chronos-3-mini,3.6154,138.7972,0.0
-hm_index,chronos-3-small,3.7692,138.7972,0.0
-hm_index,moirai-2.0-small,3.9231,138.7972,0.0
-hm_index,timesfm-2.5,4.2692,138.7972,0.0
-hm_index,Window average,6.8846,138.7972,0.0
-hm_index,AutoTheta,6.8846,138.7972,0.0
-hm_index,AutoARIMA,7.6923,138.7972,0.0
-hm_index,Naive,7.7692,138.7972,0.0
-hm_index,Seasonal naive,8.5,138.7972,0.0
-hm_index,AutoETS,10.0,138.7972,0.0
-hm_product,moirai-2.0-small,3.3462,144.4126,0.0
-hm_product,chronos-2,3.3846,144.4126,0.0
-hm_product,chronos-3-mini,3.5,144.4126,0.0
-hm_product,chronos-3-small,3.5769,144.4126,0.0
-hm_product,timesfm-2.5,4.0385,144.4126,0.0
-hm_product,AutoTheta,6.6538,144.4126,0.0
-hm_product,Naive,7.5385,144.4126,0.0
-hm_product,Window average,7.6538,144.4126,0.0
-hm_product,AutoARIMA,7.8462,144.4126,0.0
-hm_product,Seasonal naive,8.3846,144.4126,0.0
-hm_product,AutoETS,10.0769,144.4126,0.0
-pbs_monthly,chronos-3-small,4.52,58.1673,0.0
-pbs_monthly,chronos-3-mini,4.52,58.1673,0.0
-pbs_monthly,timesfm-2.5,4.64,58.1673,0.0
-pbs_monthly,Window average,4.72,58.1673,0.0
-pbs_monthly,Seasonal naive,4.76,58.1673,0.0
-pbs_monthly,AutoARIMA,5.56,58.1673,0.0
-pbs_monthly,moirai-2.0-small,6.28,58.1673,0.0
-pbs_monthly,AutoETS,6.6,58.1673,0.0
-pbs_monthly,AutoTheta,7.4,58.1673,0.0
-pbs_monthly,chronos-2,7.76,58.1673,0.0
-pbs_monthly,Naive,9.24,58.1673,0.0
+pakistan_ecom,moirai-2.0-small,3.5385,135.5757,0.0
+pakistan_ecom,timesfm-2.5,3.5769,135.5757,0.0
+pakistan_ecom,timesfm-3.0,4.0769,135.5757,0.0
+pakistan_ecom,chronos-3-large,5.0769,135.5757,0.0
+pakistan_ecom,chronos-3-small,5.6923,135.5757,0.0
+pakistan_ecom,chronos-3-mini,6.0385,135.5757,0.0
+pakistan_ecom,chronos-2,6.3846,135.5757,0.0
+pakistan_ecom,Window average,8.5769,135.5757,0.0
+pakistan_ecom,Naive,8.6923,135.5757,0.0
+pakistan_ecom,AutoETS,8.8077,135.5757,0.0
+pakistan_ecom,AutoTheta,9.4231,135.5757,0.0
+pakistan_ecom,AutoARIMA,10.1538,135.5757,0.0
+pakistan_ecom,Seasonal naive,10.9615,135.5757,0.0
+hm_index,chronos-2,3.3077,159.8597,0.0
+hm_index,timesfm-3.0,4.1923,159.8597,0.0
+hm_index,chronos-3-mini,4.5769,159.8597,0.0
+hm_index,chronos-3-large,4.8846,159.8597,0.0
+hm_index,chronos-3-small,5.0385,159.8597,0.0
+hm_index,moirai-2.0-small,5.2308,159.8597,0.0
+hm_index,timesfm-2.5,5.5,159.8597,0.0
+hm_index,Window average,8.5385,159.8597,0.0
+hm_index,AutoTheta,8.5385,159.8597,0.0
+hm_index,AutoARIMA,9.4615,159.8597,0.0
+hm_index,Naive,9.5385,159.8597,0.0
+hm_index,Seasonal naive,10.2692,159.8597,0.0
+hm_index,AutoETS,11.9231,159.8597,0.0
+hm_product,chronos-2,4.1538,163.907,0.0
+hm_product,moirai-2.0-small,4.4231,163.907,0.0
+hm_product,timesfm-3.0,4.4231,163.907,0.0
+hm_product,chronos-3-mini,4.5385,163.907,0.0
+hm_product,chronos-3-small,4.6538,163.907,0.0
+hm_product,chronos-3-large,4.8846,163.907,0.0
+hm_product,timesfm-2.5,5.1538,163.907,0.0
+hm_product,AutoTheta,8.2308,163.907,0.0
+hm_product,Naive,9.3077,163.907,0.0
+hm_product,Window average,9.3462,163.907,0.0
+hm_product,AutoARIMA,9.6923,163.907,0.0
+hm_product,Seasonal naive,10.1923,163.907,0.0
+hm_product,AutoETS,12.0,163.907,0.0
+pbs_monthly,chronos-3-large,4.68,72.3903,0.0
+pbs_monthly,chronos-3-small,5.52,72.3903,0.0
+pbs_monthly,Seasonal naive,5.52,72.3903,0.0
+pbs_monthly,chronos-3-mini,5.52,72.3903,0.0
+pbs_monthly,timesfm-2.5,5.6,72.3903,0.0
+pbs_monthly,Window average,5.8,72.3903,0.0
+pbs_monthly,timesfm-3.0,6.36,72.3903,0.0
+pbs_monthly,AutoARIMA,6.76,72.3903,0.0
+pbs_monthly,moirai-2.0-small,7.68,72.3903,0.0
+pbs_monthly,AutoETS,8.0,72.3903,0.0
+pbs_monthly,AutoTheta,9.04,72.3903,0.0
+pbs_monthly,chronos-2,9.48,72.3903,0.0
+pbs_monthly,Naive,11.04,72.3903,0.0
