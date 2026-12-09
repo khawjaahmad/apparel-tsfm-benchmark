@@ -7,7 +7,7 @@ from config import TABLES, FIGURES
 BLUE, ORANGE, INK, MUTED = "#257de0", "#f47230", "#191919", "#666666"  # palette validated for colour-vision deficiency
 TITLE = {"pakistan_ecom": "Pakistan e-commerce, daily", "hm_index": "H&M departments, daily",
          "hm_product": "H&M product groups, daily", "pbs_monthly": "Pakistan PBS exports, monthly"}
-ZERO = ["chronos-3-small", "chronos-3-mini", "chronos-2", "timesfm-2.5", "moirai-2.0-small"]
+ZERO = ["chronos-3-small", "chronos-3-mini", "chronos-2", "timesfm-2.5", "moirai-2.0-small", "chronos-3-large", "timesfm-3.0"]
 plt.rcParams.update({"font.size": 9, "axes.edgecolor": "#999", "xtick.color": MUTED, "ytick.color": INK})
 s = pd.read_csv(TABLES / "summary.csv")
 

@@ -4,7 +4,8 @@ from scipy import stats
 from config import DATASETS, FORECASTS, TABLES, QUANTILES
 import data
 
-ZERO_SHOT = ["chronos-3-small", "chronos-3-mini", "chronos-2", "timesfm-2.5", "moirai-2.0-small"]
+ZERO_SHOT = ["chronos-3-small", "chronos-3-mini", "chronos-2", "timesfm-2.5", "moirai-2.0-small", "chronos-3-large", "timesfm-3.0"]
+SIZE_PAIRS = [("chronos-3-large", "chronos-3-small"), ("chronos-3-small", "chronos-3-mini"), ("timesfm-3.0", "timesfm-2.5")]
 CLASSICAL = ["Seasonal naive", "Naive", "Window average", "AutoETS", "AutoARIMA", "AutoTheta"]
 
 
@@ -62,7 +63,7 @@ def summarise(r):
 
 
 if __name__ == "__main__":
-    allr, summ, dms, fried, covt = [], [], [], [], []
+    allr, summ, dms, fried, covt, sizes = [], [], [], [], [], []
     for name in DATASETS:
         r = score(name); allr.append(r)
         s = summarise(r).assign(dataset=name).sort_values("mean_MASE"); summ.append(s)
@@ -89,7 +90,16 @@ if __name__ == "__main__":
                 rows.append(dict(dataset=name, model=m, vs=base, mean_MASE=L[m].mean(), base_MASE=L[base].mean(),
                                  pct_change=(L[m].mean() / L[base].mean() - 1) * 100, DM=st, p=p, origins_better=int((L[m] < L[base]).sum())))
             ct = pd.DataFrame(rows); ct["p_holm"] = holm(ct.p); covt.append(ct)
+        sz = []  # does the bigger model of a family beat the smaller one?
+        for big, small in SIZE_PAIRS:
+            if big in L and small in L:
+                st, p = dm_test(L[big] - L[small], lag)
+                sz.append(dict(dataset=name, bigger=big, smaller=small, MASE_bigger=L[big].mean(), MASE_smaller=L[small].mean(),
+                               pct_change=(L[big].mean() / L[small].mean() - 1) * 100, DM=st, p=p, origins_better=int((L[big] < L[small]).sum())))
+        sizes.extend(sz)
     pd.concat(allr).to_csv(TABLES / "scores_per_series_origin.csv", index=False)
+    st = pd.DataFrame(sizes); st["p_holm"] = holm(st.p); st.to_csv(TABLES / "size_tests_holm.csv", index=False)
+    print(st.round(4).to_string(index=False))
     summ = pd.concat(summ); summ.to_csv(TABLES / "summary.csv", index=False)
     dms = pd.concat(dms); dms["p_holm_global"] = holm(dms.p); dms.to_csv(TABLES / "dm_tests_holm.csv", index=False)
     pd.concat(fried).to_csv(TABLES / "friedman_ranks.csv", index=False)

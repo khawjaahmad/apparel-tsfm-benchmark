@@ -1,0 +1,13 @@
+dataset,bigger,smaller,MASE_bigger,MASE_smaller,pct_change,DM,p,origins_better,p_holm
+pakistan_ecom,chronos-3-large,chronos-3-small,0.5899,0.5939,-0.6625,-0.2614,0.7959,17,1.0
+pakistan_ecom,chronos-3-small,chronos-3-mini,0.5939,0.5906,0.55,0.2498,0.8048,12,1.0
+pakistan_ecom,timesfm-3.0,timesfm-2.5,0.5581,0.5598,-0.2874,-0.1254,0.9012,9,1.0
+hm_index,chronos-3-large,chronos-3-small,0.6953,0.6976,-0.3397,-0.1651,0.8702,15,1.0
+hm_index,chronos-3-small,chronos-3-mini,0.6976,0.6963,0.1848,0.1817,0.8573,11,1.0
+hm_index,timesfm-3.0,timesfm-2.5,0.6797,0.7155,-5.0093,-2.142,0.0421,18,0.5055
+hm_product,chronos-3-large,chronos-3-small,0.8026,0.8111,-1.046,-0.4207,0.6776,12,1.0
+hm_product,chronos-3-small,chronos-3-mini,0.8111,0.8196,-1.0321,-0.8956,0.379,13,1.0
+hm_product,timesfm-3.0,timesfm-2.5,0.8078,0.83,-2.674,-1.6794,0.1055,16,1.0
+pbs_monthly,chronos-3-large,chronos-3-small,0.7388,0.7442,-0.7279,-0.3654,0.718,15,1.0
+pbs_monthly,chronos-3-small,chronos-3-mini,0.7442,0.7512,-0.9311,-0.7254,0.4752,13,1.0
+pbs_monthly,timesfm-3.0,timesfm-2.5,0.7539,0.7486,0.6956,1.0618,0.2989,10,1.0

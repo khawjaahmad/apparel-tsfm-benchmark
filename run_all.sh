@@ -14,6 +14,8 @@ $MAIN prepare_pbs.py || $MAIN prepare_pbs.py --snapshot   # falls back to the sh
 $MAIN run_main.py
 $TFM run_timesfm.py
 $MOI run_moirai.py
+# Chronos-3-large and TimesFM-3.0 run on a GPU forecasting API; skipped unless TIMESERIES_API_URL and TIMESERIES_API_KEY are set.
+if [ -n "${TIMESERIES_API_KEY:-}" ] && [ -n "${TIMESERIES_API_URL:-}" ]; then $MAIN run_api.py; else echo "API not configured: skipping run_api.py"; fi
 
 $MAIN evaluate.py
 $MAIN figures.py
